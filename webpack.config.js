@@ -8,6 +8,7 @@ module.exports = {
     filename: 'bundle.[contenthash].js',
     path: path.resolve(__dirname, 'build'),
     clean: true,
+    publicPath: '/2653979-six-cities-3/',
   },
   devtool: 'source-map',
   plugins: [
