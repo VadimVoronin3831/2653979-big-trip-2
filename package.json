@@ -16,7 +16,7 @@
     "start": "webpack serve --mode development --open",
     "deploy": "gh-pages -d build"
   },
-  "homepage": "https://VadimVoronin3831.github.io/2653979-six-cities-3",
+  "homepage": "https://VadimVoronin3831.github.io/2653979-big-trip-2",
   "devDependencies": {
     "@babel/core": "7.21.4",
     "@babel/preset-env": "7.21.4",
